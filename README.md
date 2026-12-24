@@ -11,6 +11,9 @@ Données : jeu public **NASA C-MAPSS**, sous-ensemble **FD002** (260 moteurs en 
 usuelle : en début de vie, la dégradation n'est pas encore visible). Validation croisée **groupée par moteur**
 (5 plis, aucun moteur à la fois en entraînement et en validation), puis jeu de test officiel.
 
+**Nouveau : [base commune d'événements et de contextes](base_evenements/README.md).** Import de fichiers XML, JSON et CSV dans
+une base SQL traçable (564 300 mesures, 588 défauts injectés tous signalés), puis détection d'anomalies sans date de panne.
+
 ## Résultats (`results/rul.json`)
 
 Erreur quadratique moyenne (RMSE, en cycles) sur le test officiel ; score NASA PHM08 (asymétrique : prédire la

@@ -1,0 +1,68 @@
+{
+ "exports": {
+  "machines": 360,
+  "occurrences": 7054,
+  "mesures": 570870,
+  "defauts": 588
+ },
+ "import": {
+  "fichiers": 360,
+  "occurrences_lues": 7203,
+  "occurrences_en_base": 6913,
+  "rejetees": 141,
+  "mesures_en_base": 564300,
+  "duree_s": 15.5,
+  "second_import_occurrences": 0
+ },
+ "defauts": {
+  "contexte_divergent": {
+   "injectes": 60,
+   "retrouves": 60,
+   "signales_a_tort": 0
+  },
+  "doublon": {
+   "injectes": 89,
+   "retrouves": 89,
+   "signales_a_tort": 0
+  },
+  "horodatage_ambigu": {
+   "injectes": 9,
+   "retrouves": 9,
+   "signales_a_tort": 0
+  },
+  "horodatage_invalide": {
+   "injectes": 69,
+   "retrouves": 69,
+   "signales_a_tort": 0
+  },
+  "hors_plage": {
+   "injectes": 70,
+   "retrouves": 70,
+   "signales_a_tort": 0
+  },
+  "unite_inconnue": {
+   "injectes": 72,
+   "retrouves": 72,
+   "signales_a_tort": 0
+  },
+  "unite_mesure_inconnue_au_referentiel": {
+   "injectes": 77,
+   "retrouves": 77,
+   "signales_a_tort": 0
+  },
+  "valeur_absente": {
+   "injectes": 79,
+   "retrouves": 79,
+   "signales_a_tort": 0
+  },
+  "variable_inconnue": {
+   "injectes": 63,
+   "retrouves": 63,
+   "signales_a_tort": 0
+  }
+ },
+ "fidelite": {
+  "mesures_comparees": 559214,
+  "differentes": 0
+ }
+}

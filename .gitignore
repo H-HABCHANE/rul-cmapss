@@ -1,3 +1,6 @@
 .venv/
 data_brutes/
 __pycache__/
+exports/
+evenements.db*
+.pytest_cache/

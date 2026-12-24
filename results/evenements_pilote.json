@@ -1,0 +1,62 @@
+{
+ "occurrences": 5123,
+ "machines": 260,
+ "part_fin_de_vie": 0.456,
+ "resultats": {
+  "Isolation Forest": {
+   "auc": 0.776,
+   "precision_moyenne": 0.776,
+   "auc_ic95": [
+    0.76,
+    0.797
+   ]
+  },
+  "Distance de Mahalanobis": {
+   "auc": 0.659,
+   "precision_moyenne": 0.627,
+   "auc_ic95": [
+    0.639,
+    0.682
+   ]
+  },
+  "Âge de la machine seul": {
+   "auc": 0.627,
+   "precision_moyenne": 0.534,
+   "auc_ic95": [
+    0.592,
+    0.666
+   ]
+  },
+  "Nombre d’événements sur 7 jours": {
+   "auc": 0.667,
+   "precision_moyenne": 0.571,
+   "auc_ic95": [
+    0.639,
+    0.697
+   ]
+  },
+  "Supervisé, machines séparées": {
+   "auc": 0.869,
+   "precision_moyenne": 0.872,
+   "auc_ic95": [
+    0.857,
+    0.883
+   ]
+  },
+  "Supervisé, machines mélangées (fuite)": {
+   "auc": 0.913,
+   "precision_moyenne": 0.913,
+   "auc_ic95": [
+    0.904,
+    0.923
+   ]
+  }
+ },
+ "optimisme_du_melange": {
+  "ecart_auc": 0.044,
+  "ic95": [
+   0.036,
+   0.052
+  ]
+ }
+}
