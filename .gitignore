@@ -4,3 +4,5 @@ __pycache__/
 exports/
 evenements.db*
 .pytest_cache/
+*.npz
+2days.tar.gz

@@ -14,6 +14,9 @@ usuelle : en début de vie, la dégradation n'est pas encore visible). Validatio
 **Nouveau : [base commune d'événements et de contextes](base_evenements/README.md).** Import de fichiers XML, JSON et CSV dans
 une base SQL traçable (564 300 mesures, 588 défauts injectés tous signalés), puis détection d'anomalies sans date de panne.
 
+**Nouveau : [contrôle qualité de données de vol](qualite_vols/README.md).** Sur 2 205 vrais vols de Cessna 172, 40 ont un défaut de capteur avéré.
+Règles physiques contre réseau de neurones, testés sur 1 013 vols jamais regardés : les règles gagnent partout, sauf sur les dérives lentes.
+
 ## Résultats (`results/rul.json`)
 
 Erreur quadratique moyenne (RMSE, en cycles) sur le test officiel ; score NASA PHM08 (asymétrique : prédire la
